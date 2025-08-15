@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Special offers and coffee subscriptions at Bean Boutique – save on your favorites." />
+    <title>Special Offers • Bean Boutique</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/bean-boutique/css/styles.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container site-nav">
+        <a class="brand" href="/bean-boutique/index.html">
+          <span class="brand__logo" aria-hidden="true"></span>
+          <span class="brand__name">Bean Boutique</span>
+        </a>
+        <button class="nav__toggle" data-js="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+        <nav class="nav" aria-label="Primary" id="primary-navigation">
+          <div class="nav__menu" data-js="nav-menu" data-open="false">
+            <ul class="nav__list">
+              <li><a class="nav__link" href="/bean-boutique/index.html">Home</a></li>
+              <li><a class="nav__link" href="/bean-boutique/coffee-selection.html">Coffee Selection</a></li>
+              <li><a class="nav__link" href="/bean-boutique/brewing-equipment.html">Brewing Equipment</a></li>
+              <li><a class="nav__link" href="/bean-boutique/shopping-cart.html">Shopping Cart</a></li>
+              <li><a class="nav__link" href="/bean-boutique/events-workshops.html">Events & Workshops</a></li>
+              <li><a class="nav__link" href="/bean-boutique/special-offers.html" aria-current="page">Special Offers</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero hero--beans" role="region" aria-labelledby="offers-title">
+        <div class="container hero__content">
+          <h1 id="offers-title" class="hero__title">Special Offers & Subscriptions</h1>
+          <p>Save on your favorites and never run out of beans.</p>
+          <div class="hero__actions cluster">
+            <a class="btn btn--primary" href="#plans">See plans</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="plans" class="section" aria-labelledby="plans-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="plans-title">Subscription Plans</h2>
+            <p class="form__hint">Choose the cadence that fits your routine.</p>
+          </div>
+
+          <div class="grid grid--cards">
+            <article class="plan" aria-labelledby="p1-title">
+              <h3 id="p1-title" class="plan__title">Monthly</h3>
+              <p class="plan__price">$16 / month</p>
+              <ul class="plan__features">
+                <li>1 bag (12oz) of your choice</li>
+                <li>Roasted weekly</li>
+                <li>Cancel anytime</li>
+              </ul>
+              <button class="btn btn--primary" onclick="document.dispatchEvent(new CustomEvent('bb:add-to-cart',{detail:{id:'sub-month',name:'Monthly Subscription',price:16,image:''}}))">Add</button>
+            </article>
+
+            <article class="plan" aria-labelledby="p2-title">
+              <h3 id="p2-title" class="plan__title">Bi-Weekly</h3>
+              <p class="plan__price">$30 / 2 weeks</p>
+              <ul class="plan__features">
+                <li>2 bags (12oz) rotating origins</li>
+                <li>Priority roasting</li>
+                <li>Cancel anytime</li>
+              </ul>
+              <button class="btn btn--primary" onclick="document.dispatchEvent(new CustomEvent('bb:add-to-cart',{detail:{id:'sub-biweekly',name:'Bi-Weekly Subscription',price:30,image:''}}))">Add</button>
+            </article>
+
+            <article class="plan" aria-labelledby="p3-title">
+              <h3 id="p3-title" class="plan__title">Weekly</h3>
+              <p class="plan__price">$56 / week</p>
+              <ul class="plan__features">
+                <li>4 bags (12oz) – ideal for offices</li>
+                <li>Free local delivery</li>
+                <li>Cancel anytime</li>
+              </ul>
+              <button class="btn btn--primary" onclick="document.dispatchEvent(new CustomEvent('bb:add-to-cart',{detail:{id:'sub-weekly',name:'Weekly Subscription',price:56,image:''}}))">Add</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="promo-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="promo-title">Limited-Time Promotions</h2>
+            <p class="form__hint">Available while supplies last.</p>
+          </div>
+
+          <div class="grid grid--cards">
+            <article class="card" aria-labelledby="promo1-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Roasted_coffee_beans.jpg" alt="Roasted beans close-up" loading="lazy" />
+              <div class="card__body">
+                <h3 id="promo1-title" class="card__title">Ethiopia Spotlight – 10% Off</h3>
+                <p class="card__meta">Use code: ETHIOPIA10</p>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="promo2-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/2/26/Aeropress_and_scoop.jpg" alt="AeroPress with scoop" loading="lazy" />
+              <div class="card__body">
+                <h3 id="promo2-title" class="card__title">AeroPress Bundle – Save $10</h3>
+                <p class="card__meta">Brewer + Filters</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner grid grid--cols-1">
+        <div>
+          <strong>Bean Boutique</strong>
+          <p class="form__hint">123 Roastery Lane, Brewtown • Open daily 7am–6pm</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/bean-boutique/js/cart.js"></script>
+    <script src="/bean-boutique/js/main.js"></script>
+  </body>
+</html>

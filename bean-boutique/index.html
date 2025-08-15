@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Bean Boutique Coffee Shop – artisan coffee, brewing gear, and community events." />
+    <title>Bean Boutique Coffee Shop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/bean-boutique/css/styles.css" />
+
+    <!-- Glide.js carousel CSS (Plugin 1) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide@3.6.0/dist/css/glide.core.min.css">
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container site-nav">
+        <a class="brand" href="/bean-boutique/index.html">
+          <span class="brand__logo" aria-hidden="true"></span>
+          <span class="brand__name">Bean Boutique</span>
+        </a>
+        <button class="nav__toggle" data-js="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">
+          ☰ Menu
+        </button>
+        <nav class="nav" aria-label="Primary" id="primary-navigation">
+          <div class="nav__menu" data-js="nav-menu" data-open="false">
+            <ul class="nav__list">
+              <li><a class="nav__link" href="/bean-boutique/index.html" aria-current="page">Home</a></li>
+              <li><a class="nav__link" href="/bean-boutique/coffee-selection.html">Coffee Selection</a></li>
+              <li><a class="nav__link" href="/bean-boutique/brewing-equipment.html">Brewing Equipment</a></li>
+              <li><a class="nav__link" href="/bean-boutique/shopping-cart.html">Shopping Cart</a></li>
+              <li><a class="nav__link" href="/bean-boutique/events-workshops.html">Events & Workshops</a></li>
+              <li><a class="nav__link" href="/bean-boutique/special-offers.html">Special Offers</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" role="region" aria-labelledby="hero-title">
+        <div class="container hero__content">
+          <p class="hero__eyebrow">Artisan Roasts • Handcrafted Moments</p>
+          <h1 id="hero-title" class="hero__title">Small-batch coffee, big community flavor.</h1>
+          <p>Discover ethically sourced beans, expert brewing gear, and events that bring coffee lovers together.</p>
+          <div class="hero__actions cluster">
+            <a class="btn btn--primary" href="/bean-boutique/coffee-selection.html">Shop Coffee</a>
+            <a class="btn btn--outline" href="/bean-boutique/events-workshops.html">Join an Event</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="featured-title">Featured This Week</h2>
+            <p class="form__hint">Explore our curated beans and community happenings.</p>
+          </div>
+
+          <!-- Glide.js carousel -->
+          <div class="glide" aria-label="Featured products and events">
+            <div class="glide__track" data-glide-el="track">
+              <ul class="glide__slides">
+                <li class="glide__slide">
+                  <figure class="slide-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG" alt="Espresso shot in a ceramic cup" loading="lazy" />
+                    <figcaption class="slide-card__caption">
+                      <strong>Espresso Elegante</strong>
+                      <div class="form__hint">Dark chocolate • Citrus zest • Caramel finish</div>
+                    </figcaption>
+                  </figure>
+                </li>
+                <li class="glide__slide">
+                  <figure class="slide-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/French_press_coffee.jpg" alt="French press brewing with coarse grounds" loading="lazy" />
+                    <figcaption class="slide-card__caption">
+                      <strong>French Press Masterclass</strong>
+                      <div class="form__hint">Hands-on workshop • Saturdays</div>
+                    </figcaption>
+                  </figure>
+                </li>
+                <li class="glide__slide">
+                  <figure class="slide-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Roasted_coffee_beans.jpg" alt="Close-up of roasted coffee beans" loading="lazy" />
+                    <figcaption class="slide-card__caption">
+                      <strong>Single Origin Spotlight: Ethiopia</strong>
+                      <div class="form__hint">Floral • Stone fruit • Honey</div>
+                    </figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </div>
+            <div class="glide__arrows" data-glide-el="controls">
+              <button class="btn btn--ghost" data-glide-dir="<" aria-label="Previous slide">◀</button>
+              <button class="btn btn--ghost" data-glide-dir=">" aria-label="Next slide">▶</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="about-title">
+        <div class="container grid grid--cols-1 grid--gap-xl">
+          <div>
+            <h2 id="about-title">Slow-roasted values</h2>
+            <p>We source beans directly from small farms, roast weekly in-house, and craft every cup with care. Your purchase supports fair pay and sustainable practices.</p>
+          </div>
+          <div class="grid grid--cards">
+            <article class="card" aria-labelledby="card1-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Coffea_arabica_berries.jpg" alt="Coffee cherries on a branch" loading="lazy" />
+              <div class="card__body">
+                <h3 id="card1-title" class="card__title">Ethically Sourced</h3>
+                <p class="card__meta">Traceable single origins and thoughtful blends.</p>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="card2-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Pour_over_coffee.jpg" alt="Pour-over coffee setup" loading="lazy" />
+              <div class="card__body">
+                <h3 id="card2-title" class="card__title">Brew With Confidence</h3>
+                <p class="card__meta">Workshops, guides, and equipment to level up.</p>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="card3-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/0/03/Coffee_cupping_tasting.jpg" alt="Coffee cupping tasting" loading="lazy" />
+              <div class="card__body">
+                <h3 id="card3-title" class="card__title">Community & Events</h3>
+                <p class="card__meta">Tastings, meet-the-roaster nights, and more.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner grid grid--cols-1">
+        <div>
+          <strong>Bean Boutique</strong>
+          <p class="form__hint">123 Roastery Lane, Brewtown • Open daily 7am–6pm</p>
+        </div>
+        <div class="cluster">
+          <a href="#" class="btn btn--ghost" aria-label="Follow on Instagram">Instagram</a>
+          <a href="#" class="btn btn--ghost" aria-label="Follow on Twitter">Twitter/X</a>
+          <a href="#" class="btn btn--ghost" aria-label="Email us">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Newsletter Modal (MicroModal - Plugin 2) -->
+    <div class="modal micromodal-slide" id="newsletter-modal" aria-hidden="true">
+      <div class="modal__overlay" tabindex="-1" data-micromodal-close>
+        <div class="modal__container" role="dialog" aria-modal="true" aria-labelledby="newsletter-title">
+          <header class="modal__header">
+            <h2 id="newsletter-title" class="modal__title">Welcome to Bean Boutique</h2>
+            <button class="btn modal__close" aria-label="Close modal" data-micromodal-close>✕</button>
+          </header>
+          <div class="modal__content" id="newsletter-content">
+            <p>Join our newsletter and get <strong>10% off</strong> your first order.</p>
+            <form id="newsletter-form" class="form" novalidate>
+              <div class="form__group">
+                <label for="newsletter-email" class="form__label">Email address</label>
+                <input id="newsletter-email" name="email" type="email" class="form__input" placeholder="you@example.com" required />
+              </div>
+              <button type="submit" class="btn btn--primary">Sign up</button>
+              <p id="newsletter-confirmation" class="form__hint" aria-live="polite"></p>
+            </form>
+          </div>
+          <footer class="modal__footer">
+            <button class="btn btn--outline" data-micromodal-close>Maybe later</button>
+          </footer>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/micromodal/dist/micromodal.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide@3.6.0/dist/glide.min.js"></script>
+
+    <script src="/bean-boutique/js/main.js"></script>
+  </body>
+</html>
