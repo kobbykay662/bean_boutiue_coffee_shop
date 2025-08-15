@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Events and workshops at Bean Boutique – coffee tastings, brewing classes, and community gatherings." />
+    <title>Events & Workshops • Bean Boutique</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/bean-boutique/css/styles.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container site-nav">
+        <a class="brand" href="/bean-boutique/index.html">
+          <span class="brand__logo" aria-hidden="true"></span>
+          <span class="brand__name">Bean Boutique</span>
+        </a>
+        <button class="nav__toggle" data-js="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+        <nav class="nav" aria-label="Primary" id="primary-navigation">
+          <div class="nav__menu" data-js="nav-menu" data-open="false">
+            <ul class="nav__list">
+              <li><a class="nav__link" href="/bean-boutique/index.html">Home</a></li>
+              <li><a class="nav__link" href="/bean-boutique/coffee-selection.html">Coffee Selection</a></li>
+              <li><a class="nav__link" href="/bean-boutique/brewing-equipment.html">Brewing Equipment</a></li>
+              <li><a class="nav__link" href="/bean-boutique/shopping-cart.html">Shopping Cart</a></li>
+              <li><a class="nav__link" href="/bean-boutique/events-workshops.html" aria-current="page">Events & Workshops</a></li>
+              <li><a class="nav__link" href="/bean-boutique/special-offers.html">Special Offers</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section" aria-labelledby="events-title">
+        <div class="container">
+          <div class="section__header">
+            <h1 id="events-title">Events & Workshops</h1>
+            <p class="form__hint">Learn, taste, and connect with fellow coffee lovers.</p>
+          </div>
+
+          <div class="grid grid--cards">
+            <article class="card" aria-labelledby="ev1-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/0/03/Coffee_cupping_tasting.jpg" alt="Coffee cupping session" loading="lazy" />
+              <div class="card__body">
+                <h3 id="ev1-title" class="card__title">Coffee Cupping Night</h3>
+                <p class="card__meta">Fridays • 6–7 PM</p>
+                <p class="form__hint">Compare flavors across origins with our roaster.</p>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="ev2-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Pour_over_coffee.jpg" alt="Pour-over brewing" loading="lazy" />
+              <div class="card__body">
+                <h3 id="ev2-title" class="card__title">Pour-over Mastery</h3>
+                <p class="card__meta">Saturdays • 10–11 AM</p>
+                <p class="form__hint">Dial in grind size, ratios, and pouring technique.</p>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="ev3-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG" alt="Espresso in cup" loading="lazy" />
+              <div class="card__body">
+                <h3 id="ev3-title" class="card__title">Home Espresso Basics</h3>
+                <p class="card__meta">Sundays • 1–2 PM</p>
+                <p class="form__hint">Learn extraction fundamentals and milk texturing.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="register-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="register-title">Register</h2>
+            <p class="form__hint">Reserve your spot. We'll send a confirmation email.</p>
+          </div>
+
+          <form id="events-form" class="form" novalidate>
+            <div class="form__group">
+              <label class="form__label" for="first-name">First name</label>
+              <input id="first-name" name="firstName" class="form__input" type="text" required autocomplete="given-name" />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="last-name">Last name</label>
+              <input id="last-name" name="lastName" class="form__input" type="text" required autocomplete="family-name" />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="email">Email</label>
+              <input id="email" name="email" class="form__input" type="email" required autocomplete="email" />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="event-select">Event</label>
+              <select id="event-select" name="event" class="form__select" required>
+                <option value="">Choose an event</option>
+                <option value="cupping">Coffee Cupping Night</option>
+                <option value="pourover">Pour-over Mastery</option>
+                <option value="espresso">Home Espresso Basics</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary">Submit</button>
+            <p id="form-status" class="form__hint" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner grid grid--cols-1">
+        <div>
+          <strong>Bean Boutique</strong>
+          <p class="form__hint">123 Roastery Lane, Brewtown • Open daily 7am–6pm</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('events-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const first = document.getElementById('first-name').value.trim();
+        const last = document.getElementById('last-name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const ev = document.getElementById('event-select').value;
+        const status = document.getElementById('form-status');
+        if (!first || !last || !email || !ev) {
+          status.textContent = 'Please complete all fields.';
+          status.style.color = '#ffb4b4';
+          return;
+        }
+        status.textContent = 'Thanks! We\'ve reserved your spot and emailed details.';
+        status.style.color = '';
+        this.reset();
+      });
+    </script>
+
+    <script src="/bean-boutique/js/main.js"></script>
+  </body>
+</html>

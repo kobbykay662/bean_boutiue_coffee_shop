@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Explore Bean Boutique's unique coffee selection with tasting notes and brewing recommendations." />
+    <title>Coffee Selection • Bean Boutique</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/bean-boutique/css/styles.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container site-nav">
+        <a class="brand" href="/bean-boutique/index.html">
+          <span class="brand__logo" aria-hidden="true"></span>
+          <span class="brand__name">Bean Boutique</span>
+        </a>
+        <button class="nav__toggle" data-js="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+        <nav class="nav" aria-label="Primary" id="primary-navigation">
+          <div class="nav__menu" data-js="nav-menu" data-open="false">
+            <ul class="nav__list">
+              <li><a class="nav__link" href="/bean-boutique/index.html">Home</a></li>
+              <li><a class="nav__link" href="/bean-boutique/coffee-selection.html" aria-current="page">Coffee Selection</a></li>
+              <li><a class="nav__link" href="/bean-boutique/brewing-equipment.html">Brewing Equipment</a></li>
+              <li><a class="nav__link" href="/bean-boutique/shopping-cart.html">Shopping Cart</a></li>
+              <li><a class="nav__link" href="/bean-boutique/events-workshops.html">Events & Workshops</a></li>
+              <li><a class="nav__link" href="/bean-boutique/special-offers.html">Special Offers</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section" aria-labelledby="coffee-title">
+        <div class="container">
+          <div class="section__header">
+            <h1 id="coffee-title">Coffee Selection</h1>
+            <p class="form__hint">Search blends and single origins. Highlighted matches appear in yellow.</p>
+          </div>
+
+          <form class="form" role="search" aria-label="Coffee search" onsubmit="return false;">
+            <label for="coffee-search" class="form__label">Search coffees</label>
+            <input id="coffee-search" class="form__input search-input" type="search" name="q" placeholder="Try: Ethiopia, chocolate, pour-over" autocomplete="off" />
+            <p class="form__hint"><span id="results-count"></span> results</p>
+          </form>
+
+          <div id="coffee-results" class="grid grid--cards" aria-live="polite" aria-busy="false"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner grid grid--cols-1">
+        <div>
+          <strong>Bean Boutique</strong>
+          <p class="form__hint">123 Roastery Lane, Brewtown • Open daily 7am–6pm</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Plugins: Fuse.js (search) and Mark.js (highlight) -->
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mark.js@8.11.1/dist/mark.min.js"></script>
+
+    <!-- Data and logic -->
+    <script src="/bean-boutique/js/coffee-data.js"></script>
+    <script src="/bean-boutique/js/cart.js"></script>
+    <script src="/bean-boutique/js/main.js"></script>
+    <script src="/bean-boutique/js/search.js"></script>
+  </body>
+</html>

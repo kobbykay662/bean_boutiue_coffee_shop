@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Brewing equipment at Bean Boutique – espresso machines, French presses, grinders, and more." />
+    <title>Brewing Equipment • Bean Boutique</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/bean-boutique/css/styles.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container site-nav">
+        <a class="brand" href="/bean-boutique/index.html">
+          <span class="brand__logo" aria-hidden="true"></span>
+          <span class="brand__name">Bean Boutique</span>
+        </a>
+        <button class="nav__toggle" data-js="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+        <nav class="nav" aria-label="Primary" id="primary-navigation">
+          <div class="nav__menu" data-js="nav-menu" data-open="false">
+            <ul class="nav__list">
+              <li><a class="nav__link" href="/bean-boutique/index.html">Home</a></li>
+              <li><a class="nav__link" href="/bean-boutique/coffee-selection.html">Coffee Selection</a></li>
+              <li><a class="nav__link" href="/bean-boutique/brewing-equipment.html" aria-current="page">Brewing Equipment</a></li>
+              <li><a class="nav__link" href="/bean-boutique/shopping-cart.html">Shopping Cart</a></li>
+              <li><a class="nav__link" href="/bean-boutique/events-workshops.html">Events & Workshops</a></li>
+              <li><a class="nav__link" href="/bean-boutique/special-offers.html">Special Offers</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section" aria-labelledby="equip-title">
+        <div class="container">
+          <div class="section__header">
+            <h1 id="equip-title">Brewing Equipment</h1>
+            <p class="form__hint">Curated tools for every brew method.</p>
+          </div>
+
+          <div class="grid grid--cards">
+            <article class="card" aria-labelledby="eq1-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Piston_coffee_maker.jpg" alt="French press" loading="lazy" />
+              <div class="card__body">
+                <h3 id="eq1-title" class="card__title">Classic French Press</h3>
+                <p class="card__meta">Rich body • Simple cleanup • 4-cup</p>
+              </div>
+              <div class="card__footer">
+                <span class="price">$29.00</span>
+                <button class="btn btn--primary" onclick="document.dispatchEvent(new CustomEvent('bb:add-to-cart',{detail:{id:'eq-fp',name:'Classic French Press',price:29,image:'https://upload.wikimedia.org/wikipedia/commons/2/28/Piston_coffee_maker.jpg'}}))">Add to cart</button>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="eq2-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/2/26/Aeropress_and_scoop.jpg" alt="AeroPress brewer" loading="lazy" />
+              <div class="card__body">
+                <h3 id="eq2-title" class="card__title">AeroPress Brewer</h3>
+                <p class="card__meta">Portable • Versatile • Quick brew</p>
+              </div>
+              <div class="card__footer">
+                <span class="price">$39.00</span>
+                <button class="btn btn--primary" onclick="document.dispatchEvent(new CustomEvent('bb:add-to-cart',{detail:{id:'eq-ap',name:'AeroPress Brewer',price:39,image:'https://upload.wikimedia.org/wikipedia/commons/2/26/Aeropress_and_scoop.jpg'}}))">Add to cart</button>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="eq3-title">
+              <img class="card__media" src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Expobar_Office_Leva_in_a_kitchen.jpg" alt="Espresso machine" loading="lazy" />
+              <div class="card__body">
+                <h3 id="eq3-title" class="card__title">Home Espresso Machine</h3>
+                <p class="card__meta">Powerful steam • Consistent shots</p>
+              </div>
+              <div class="card__footer">
+                <span class="price">$499.00</span>
+                <button class="btn btn--primary" onclick="document.dispatchEvent(new CustomEvent('bb:add-to-cart',{detail:{id:'eq-em',name:'Home Espresso Machine',price:499,image:'https://upload.wikimedia.org/wikipedia/commons/c/c5/Expobar_Office_Leva_in_a_kitchen.jpg'}}))">Add to cart</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner grid grid--cols-1">
+        <div>
+          <strong>Bean Boutique</strong>
+          <p class="form__hint">123 Roastery Lane, Brewtown • Open daily 7am–6pm</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/bean-boutique/js/cart.js"></script>
+    <script src="/bean-boutique/js/main.js"></script>
+  </body>
+</html>
