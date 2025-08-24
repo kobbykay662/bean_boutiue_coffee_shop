@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bean Boutique | Artisanal Coffee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/bean-boutique/assets/css/styles.css" />
+    <link rel="icon" href="/bean-boutique/assets/img/favicon.png">
+    <meta name="description" content="Small-batch beans. Big flavor. Ethically sourced coffee, freshly roasted." />
+</head>
+<body>
+    <header class="site-header" id="top">
+        <nav class="nav" aria-label="Primary">
+            <a class="logo" href="/bean-boutique/index.html">Bean Boutique</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a class="active" href="/bean-boutique/index.html">Home</a></li>
+                <li><a href="/bean-boutique/shop.html">Shop</a></li>
+                <li><a href="/bean-boutique/about.html">About</a></li>
+                <li><a href="/bean-boutique/contact.html">Contact</a></li>
+                <li><a class="cart-link" href="/bean-boutique/cart.html" aria-label="Cart"><span class="cart-count">0</span> Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Small-batch beans. Big flavor.</h1>
+                <p>Discover ethically sourced, freshly roasted coffee curated by people who care.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="/bean-boutique/shop.html">Shop beans</a>
+                    <a class="btn" href="/bean-boutique/about.html">Our story</a>
+                </div>
+            </div>
+        </section>
+        <section class="features">
+            <h2 class="section-title">Why Bean Boutique</h2>
+            <div class="feature-grid">
+                <article class="feature">
+                    <h3>Ethically Sourced</h3>
+                    <p>We partner directly with farms to ensure fair wages and sustainable practices.</p>
+                </article>
+                <article class="feature">
+                    <h3>Freshly Roasted</h3>
+                    <p>Every bag is roasted weekly in small batches for maximum flavor.</p>
+                </article>
+                <article class="feature">
+                    <h3>Expertly Curated</h3>
+                    <p>Tasting notes and brew guides help you dial in the perfect cup.</p>
+                </article>
+            </div>
+        </section>
+        <section class="featured-products" aria-labelledby="featured-products-title">
+            <div class="section-header">
+                <h2 id="featured-products-title" class="section-title">Featured beans</h2>
+                <a class="link" href="/bean-boutique/shop.html">See all</a>
+            </div>
+            <div id="featured-list" class="product-grid" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Bean Boutique • Brew better, feel better</p>
+    </footer>
+    <script src="/bean-boutique/assets/js/app.js" defer></script>
+</body>
+</html>
